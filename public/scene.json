@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-04",
+ "as_of": "2026-12-05",
  "season_verdict": null,
  "rows": [
   {
@@ -620,6 +620,19 @@
    "act": "done",
    "sprout": 2,
    "events": [
+    "vs_win"
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "day": 52,
+   "change_pct": -3.23,
+   "weather": "storm",
+   "pose": "melt",
+   "act": "done",
+   "sprout": 2,
+   "events": [
+    "new_low",
     "vs_win"
    ]
   }

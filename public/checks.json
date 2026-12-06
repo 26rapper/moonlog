@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-05",
+ "as_of": "2026-12-06",
  "rows": [
   {
    "date": "2026-10-13",
@@ -477,6 +477,15 @@
    "cost_assumed": 0.082,
    "cost_ratio": 1.15,
    "maker_fill": 91.3
+  },
+  {
+   "date": "2026-12-05",
+   "same_call": 100.0,
+   "same_call_7d": 100.0,
+   "cost_rt": 0.07,
+   "cost_assumed": 0.087,
+   "cost_ratio": 0.8,
+   "maker_fill": 90.0
   }
  ]
 }

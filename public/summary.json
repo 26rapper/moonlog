@@ -11,8 +11,8 @@
  "won": 576,
  "won_share": 57.4,
  "btc_week_start": "2026-12-07",
- "btc_hold_week_pct": 5.81,
- "btc_hold_prev_week_pct": -23.89,
+ "btc_hold_week_pct": null,
+ "btc_hold_prev_week_pct": null,
  "season_start": "2026-10-15",
  "model_swap": {
   "date": "2026-10-20",

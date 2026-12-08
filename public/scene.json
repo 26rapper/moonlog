@@ -55,8 +55,7 @@
    "act": "done",
    "sprout": 0,
    "events": [
-    "new_high",
-    "vs_win"
+    "new_high"
    ]
   },
   {
@@ -68,8 +67,7 @@
    "act": "done",
    "sprout": 0,
    "events": [
-    "new_low",
-    "vs_win"
+    "new_low"
    ]
   },
   {
@@ -81,8 +79,7 @@
    "act": "done",
    "sprout": 0,
    "events": [
-    "new_low",
-    "vs_win"
+    "new_low"
    ]
   },
   {
@@ -93,9 +90,7 @@
    "pose": "sip",
    "act": "done",
    "sprout": 0,
-   "events": [
-    "vs_win"
-   ]
+   "events": []
   },
   {
    "date": "2026-10-23",
@@ -105,9 +100,7 @@
    "pose": "melt",
    "act": "done",
    "sprout": 0,
-   "events": [
-    "vs_win"
-   ]
+   "events": []
   },
   {
    "date": "2026-10-24",
@@ -118,8 +111,7 @@
    "act": "done",
    "sprout": 1,
    "events": [
-    "day10",
-    "vs_win"
+    "day10"
    ]
   },
   {
@@ -131,8 +123,7 @@
    "act": "done",
    "sprout": 1,
    "events": [
-    "new_high",
-    "vs_win"
+    "new_high"
    ]
   },
   {
@@ -143,9 +134,7 @@
    "pose": "melt",
    "act": "done",
    "sprout": 1,
-   "events": [
-    "vs_win"
-   ]
+   "events": []
   },
   {
    "date": "2026-10-27",
@@ -155,9 +144,7 @@
    "pose": "sip",
    "act": "done",
    "sprout": 1,
-   "events": [
-    "vs_win"
-   ]
+   "events": []
   },
   {
    "date": "2026-10-28",
@@ -167,9 +154,7 @@
    "pose": "melt",
    "act": "done",
    "sprout": 1,
-   "events": [
-    "vs_win"
-   ]
+   "events": []
   },
   {
    "date": "2026-10-29",
@@ -179,9 +164,7 @@
    "pose": "sip",
    "act": "done",
    "sprout": 1,
-   "events": [
-    "vs_win"
-   ]
+   "events": []
   },
   {
    "date": "2026-10-30",
@@ -192,8 +175,7 @@
    "act": "done",
    "sprout": 1,
    "events": [
-    "new_low",
-    "vs_win"
+    "new_low"
    ]
   },
   {
@@ -204,9 +186,7 @@
    "pose": "sip",
    "act": "done",
    "sprout": 1,
-   "events": [
-    "vs_win"
-   ]
+   "events": []
   },
   {
    "date": "2026-11-01",
@@ -216,9 +196,7 @@
    "pose": "doze",
    "act": "done",
    "sprout": 1,
-   "events": [
-    "vs_win"
-   ]
+   "events": []
   },
   {
    "date": "2026-11-02",
@@ -316,8 +294,7 @@
    "act": "done",
    "sprout": 1,
    "events": [
-    "new_high",
-    "vs_win"
+    "new_high"
    ]
   },
   {
@@ -329,8 +306,7 @@
    "act": "done",
    "sprout": 1,
    "events": [
-    "new_high",
-    "vs_win"
+    "new_high"
    ]
   },
   {
@@ -342,8 +318,7 @@
    "act": "done",
    "sprout": 1,
    "events": [
-    "new_high",
-    "vs_win"
+    "new_high"
    ]
   },
   {
@@ -367,9 +342,7 @@
    "pose": "melt",
    "act": "done",
    "sprout": 2,
-   "events": [
-    "vs_win"
-   ]
+   "events": []
   },
   {
    "date": "2026-11-15",
@@ -380,8 +353,7 @@
    "act": "done",
    "sprout": 2,
    "events": [
-    "new_low",
-    "vs_win"
+    "new_low"
    ]
   },
   {
@@ -392,9 +364,7 @@
    "pose": "sip",
    "act": "done",
    "sprout": 2,
-   "events": [
-    "vs_win"
-   ]
+   "events": []
   },
   {
    "date": "2026-11-17",
@@ -405,8 +375,7 @@
    "act": "done",
    "sprout": 2,
    "events": [
-    "new_low",
-    "vs_win"
+    "new_low"
    ]
   },
   {
@@ -417,9 +386,7 @@
    "pose": "sip",
    "act": "done",
    "sprout": 2,
-   "events": [
-    "vs_win"
-   ]
+   "events": []
   },
   {
    "date": "2026-11-19",
@@ -430,8 +397,7 @@
    "act": "done",
    "sprout": 2,
    "events": [
-    "new_low",
-    "vs_win"
+    "new_low"
    ]
   },
   {
@@ -442,9 +408,7 @@
    "pose": "sip",
    "act": "done",
    "sprout": 2,
-   "events": [
-    "vs_win"
-   ]
+   "events": []
   },
   {
    "date": "2026-11-21",
@@ -454,9 +418,7 @@
    "pose": "sip",
    "act": "done",
    "sprout": 2,
-   "events": [
-    "vs_win"
-   ]
+   "events": []
   },
   {
    "date": "2026-11-22",
@@ -466,9 +428,7 @@
    "pose": "melt",
    "act": "done",
    "sprout": 2,
-   "events": [
-    "vs_win"
-   ]
+   "events": []
   },
   {
    "date": "2026-11-23",
@@ -479,8 +439,7 @@
    "act": "done",
    "sprout": 2,
    "events": [
-    "new_high",
-    "vs_win"
+    "new_high"
    ]
   },
   {
@@ -492,8 +451,7 @@
    "act": "done",
    "sprout": 2,
    "events": [
-    "new_high",
-    "vs_win"
+    "new_high"
    ]
   },
   {
@@ -582,9 +540,7 @@
    "pose": "melt",
    "act": "done",
    "sprout": 2,
-   "events": [
-    "vs_win"
-   ]
+   "events": []
   },
   {
    "date": "2026-12-02",
@@ -594,9 +550,7 @@
    "pose": "sip",
    "act": "done",
    "sprout": 2,
-   "events": [
-    "vs_win"
-   ]
+   "events": []
   },
   {
    "date": "2026-12-03",
@@ -607,8 +561,7 @@
    "act": "done",
    "sprout": 2,
    "events": [
-    "new_high",
-    "vs_win"
+    "new_high"
    ]
   },
   {
@@ -619,9 +572,7 @@
    "pose": "melt",
    "act": "done",
    "sprout": 2,
-   "events": [
-    "vs_win"
-   ]
+   "events": []
   },
   {
    "date": "2026-12-05",
@@ -632,8 +583,7 @@
    "act": "done",
    "sprout": 2,
    "events": [
-    "new_low",
-    "vs_win"
+    "new_low"
    ]
   },
   {

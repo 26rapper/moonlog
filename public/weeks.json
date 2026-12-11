@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-10",
+ "as_of": "2026-12-11",
  "rows": [
   {
    "week_start": "2026-10-12",
@@ -51,23 +51,23 @@
   },
   {
    "week_start": "2026-12-07",
-   "kong_pct": -3.03,
-   "btc_pct": 7.24,
-   "trades": 113
+   "kong_pct": -4.05,
+   "btc_pct": 4.37,
+   "trades": 130
   }
  ],
  "last7": {
-  "from": "2026-12-04",
-  "to": "2026-12-10",
+  "from": "2026-12-05",
+  "to": "2026-12-11",
   "nights": 7,
-  "moonlog_pct": -11.02,
-  "btc_pct": -8.15
+  "moonlog_pct": -8.18,
+  "btc_pct": -8.18
  },
  "since_start": {
   "from": "2026-10-15",
-  "to": "2026-12-10",
-  "nights": 57,
-  "moonlog_pct": 52.7,
-  "btc_pct": -42.21
+  "to": "2026-12-11",
+  "nights": 58,
+  "moonlog_pct": 51.1,
+  "btc_pct": -43.76
  }
 }

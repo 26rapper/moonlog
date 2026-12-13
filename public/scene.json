@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-12",
- "season_verdict": null,
+ "as_of": "2026-12-13",
+ "season_verdict": "pass",
  "rows": [
   {
    "date": "2026-10-15",
@@ -724,7 +724,25 @@
     "new_low",
     "down3"
    ]
+  },
+  {
+   "date": "2026-12-13",
+   "day": 60,
+   "change_pct": -0.82,
+   "weather": "rain",
+   "pose": "melt",
+   "act": "done",
+   "sprout": 3,
+   "events": [
+    "day60",
+    "new_low"
+   ]
   }
  ],
- "prep": []
+ "prep": [],
+ "season_gates": {
+  "c": "pass",
+  "b": "pass",
+  "d": "pass"
+ }
 }

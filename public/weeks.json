@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-12",
+ "as_of": "2026-12-13",
  "rows": [
   {
    "week_start": "2026-10-12",
@@ -51,23 +51,32 @@
   },
   {
    "week_start": "2026-12-07",
-   "kong_pct": -4.16,
-   "btc_pct": 5.98,
-   "trades": 151
+   "kong_pct": -4.95,
+   "btc_pct": 6.02,
+   "trades": 170
   }
  ],
  "last7": {
-  "from": "2026-12-06",
-  "to": "2026-12-12",
+  "from": "2026-12-07",
+  "to": "2026-12-13",
   "nights": 7,
-  "moonlog_pct": -5.22,
-  "btc_pct": 9.66
+  "moonlog_pct": -4.95,
+  "btc_pct": 6.02
  },
  "since_start": {
   "from": "2026-10-15",
-  "to": "2026-12-12",
-  "nights": 59,
-  "moonlog_pct": 50.93,
-  "btc_pct": -42.89
+  "to": "2026-12-13",
+  "nights": 60,
+  "moonlog_pct": 49.69,
+  "btc_pct": -42.87
+ },
+ "at_verdict": {
+  "from": "2026-10-15",
+  "to": "2026-12-13",
+  "nights": 60,
+  "moonlog_pct": 49.69,
+  "btc_pct": -42.87,
+  "judge_mdd_pct": -13.19,
+  "closed": 1143
  }
 }

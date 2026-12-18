@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-14",
+ "as_of": "2026-12-18",
  "rows": [
   {
    "date": "2026-10-14",
@@ -558,6 +558,42 @@
    "day_low_hh": 21,
    "day_high_usd": -64,
    "day_high_hh": 9
+  },
+  {
+   "date": "2026-12-15",
+   "pct": 38.86,
+   "usd": 13886,
+   "day_low_usd": -690,
+   "day_low_hh": 21,
+   "day_high_usd": -144,
+   "day_high_hh": 1
+  },
+  {
+   "date": "2026-12-16",
+   "pct": 40.74,
+   "usd": 14074,
+   "day_low_usd": -43,
+   "day_low_hh": 9,
+   "day_high_usd": 189,
+   "day_high_hh": 21
+  },
+  {
+   "date": "2026-12-17",
+   "pct": 36.46,
+   "usd": 13646,
+   "day_low_usd": -428,
+   "day_low_hh": 21,
+   "day_high_usd": 9,
+   "day_high_hh": 9
+  },
+  {
+   "date": "2026-12-18",
+   "pct": 36.83,
+   "usd": 13683,
+   "day_low_usd": 32,
+   "day_low_hh": 13,
+   "day_high_usd": 59,
+   "day_high_hh": 5
   }
  ],
  "prep": []

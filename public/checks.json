@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-14",
+ "as_of": "2026-12-18",
  "rows": [
   {
    "date": "2026-10-13",
@@ -549,6 +549,42 @@
    "cost_assumed": 0.079,
    "cost_ratio": 1.75,
    "maker_fill": 59.3
+  },
+  {
+   "date": "2026-12-14",
+   "same_call": 100.0,
+   "same_call_7d": 100.0,
+   "cost_rt": 0.124,
+   "cost_assumed": 0.075,
+   "cost_ratio": 1.65,
+   "maker_fill": 76.5
+  },
+  {
+   "date": "2026-12-15",
+   "same_call": 100.0,
+   "same_call_7d": 100.0,
+   "cost_rt": 0.284,
+   "cost_assumed": 0.081,
+   "cost_ratio": 3.52,
+   "maker_fill": 55.6
+  },
+  {
+   "date": "2026-12-16",
+   "same_call": 100.0,
+   "same_call_7d": 100.0,
+   "cost_rt": 0.147,
+   "cost_assumed": 0.083,
+   "cost_ratio": 1.77,
+   "maker_fill": 85.2
+  },
+  {
+   "date": "2026-12-17",
+   "same_call": 100.0,
+   "same_call_7d": 100.0,
+   "cost_rt": 0.089,
+   "cost_assumed": 0.084,
+   "cost_ratio": 1.06,
+   "maker_fill": 84.2
   }
  ]
 }

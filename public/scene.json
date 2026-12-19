@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-18",
+ "as_of": "2026-12-19",
  "season_verdict": "pass",
  "rows": [
   {
@@ -791,6 +791,16 @@
    "day": 65,
    "change_pct": 0.27,
    "weather": "clear",
+   "pose": "sip",
+   "act": "done",
+   "sprout": 3,
+   "events": []
+  },
+  {
+   "date": "2026-12-19",
+   "day": 66,
+   "change_pct": 2.38,
+   "weather": "clear_star",
    "pose": "sip",
    "act": "done",
    "sprout": 3,

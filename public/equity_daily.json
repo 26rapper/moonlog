@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-23",
+ "as_of": "2026-12-25",
  "rows": [
   {
    "date": "2026-10-14",
@@ -639,6 +639,24 @@
    "day_low_hh": 9,
    "day_high_usd": 33,
    "day_high_hh": 13
+  },
+  {
+   "date": "2026-12-24",
+   "pct": 38.74,
+   "usd": 13874,
+   "day_low_usd": -608,
+   "day_low_hh": 21,
+   "day_high_usd": -174,
+   "day_high_hh": 1
+  },
+  {
+   "date": "2026-12-25",
+   "pct": 38.34,
+   "usd": 13834,
+   "day_low_usd": -101,
+   "day_low_hh": 17,
+   "day_high_usd": -27,
+   "day_high_hh": 1
   }
  ],
  "prep": []
